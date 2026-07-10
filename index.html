@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Abdelrahman Mohamed — AI Student, Machine Learning Enthusiast & Data Analyst. Premium portfolio showcasing AI projects, skills, and services.">
+  <meta name="keywords" content="Abdelrahman Mohamed, AI Engineer, Machine Learning, Data Analysis, Portfolio">
+  <meta name="author" content="Abdelrahman Mohamed">
+  <title>Abdelrahman Mohamed | AI & Data Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Cursor Glow -->
+  <div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
+
+  <!-- Mouse Follow Gradient -->
+  <div class="mouse-gradient" id="mouse-gradient" aria-hidden="true"></div>
+
+  <!-- Loading Screen -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="loader-orbit"></div>
+      <span class="loader-logo">AM</span>
+    </div>
+    <p class="loader-text">Loading Experience</p>
+  </div>
+
+  <!-- Navigation -->
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#home" class="nav-logo">
+        <span class="logo-mark">AM</span>
+        <span class="logo-text">Abdelrahman</span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+          <i class="fa-solid fa-sun icon-light"></i>
+          <i class="fa-solid fa-moon icon-dark"></i>
+        </button>
+        <a href="#" class="btn btn-resume ripple" download>
+          <i class="fa-solid fa-download"></i> Resume
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ==================== HOME ==================== -->
+    <section class="home section" id="home">
+      <div class="home-particles" id="particles" aria-hidden="true"></div>
+      <div class="home-shapes" aria-hidden="true">
+        <div class="shape shape-1 parallax" data-speed="0.03"></div>
+        <div class="shape shape-2 parallax" data-speed="-0.02"></div>
+        <div class="shape shape-3 parallax" data-speed="0.04"></div>
+      </div>
+
+      <div class="container home-grid">
+        <div class="home-content reveal-up">
+          <p class="home-greeting">Hello, I'm</p>
+          <h1 class="home-name">Abdelrahman Mohamed</h1>
+          <p class="home-typewriter">
+            <span id="typewriter"></span><span class="typewriter-cursor">|</span>
+          </p>
+          <p class="home-desc">
+            Artificial Intelligence graduate passionate about Machine Learning, Data Analysis,
+            and building intelligent solutions that transform complex data into meaningful impact.
+          </p>
+          <div class="home-buttons">
+            <a href="image/Abdelrahman_Mohamed_Abdelrahman_FlowCV_Resume_2026-06-26.pdf" class="btn btn-primary ripple">
+              <i class="fa-solid fa-file-arrow-down"></i> Download CV
+            </a>
+            <a href="#projects" class="btn btn-outline ripple">
+              <i class="fa-solid fa-layer-group"></i> View Projects
+            </a>
+          </div>
+          <div class="home-social">
+            <a href="https://www.linkedin.com/in/abdelrahman-tawfik159753?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.facebook.com/share/18VnoVzicm/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="mailto:abdelrahman194283@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+          </div>
+        </div>
+
+        <div class="home-visual reveal-right">
+          <div class="portrait-wrap float">
+            <div class="portrait-glow"></div>
+            <div class="portrait-ring"></div>
+            <div class="portrait-frame">
+              <div class="portrait-placeholder">
+                <i class="fa-solid fa-user"></i>
+                <span><img src="image/ChatGPT Image Jul 7, 2026, 11_22_57 PM.png" alt=""></span>
+              </div>
+            </div>
+            <div class="float-badge badge-1"><i class="fa-solid fa-brain"></i> AI</div>
+            <div class="float-badge badge-2"><i class="fa-solid fa-chart-line"></i> Data</div>
+            <div class="float-badge badge-3"><i class="fa-brands fa-python"></i> Python</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT ==================== -->
+    <section class="about section" id="about">
+      <div class="container">
+        <header class="section-header reveal-up">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">Crafting Intelligence<br>Through Data & AI</h2>
+          <p class="section-subtitle">Passionate about turning ideas into intelligent, data-driven solutions.</p>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-text reveal-left">
+            <p>My name is <strong>Abdelrahman Mohamed</strong>, a recent graduate from the Faculty of Artificial Intelligence, Machine Learning Department. I specialize in building machine learning models and extracting actionable insights from complex datasets.</p>
+            <p>My career goal is to become a leading AI Engineer who develops scalable, ethical, and impactful AI systems. I am driven by curiosity, continuous learning, and a deep passion for solving real-world problems through technology.</p>
+            <p>During my academic journey, I worked on diverse AI projects spanning predictive modeling, computer vision, and data visualization — gaining hands-on experience that bridges theory and practice.</p>
+          </div>
+
+          <div class="stats-grid reveal-right">
+            <div class="stat-card glass">
+              <i class="fa-solid fa-folder-open stat-icon"></i>
+              <span class="stat-number" data-target="12">0</span>
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat-card glass">
+              <i class="fa-solid fa-certificate stat-icon"></i>
+              <span class="stat-number" data-target="5">0</span>
+              <span class="stat-label">Certificates</span>
+            </div>
+            <div class="stat-card glass">
+              <i class="fa-solid fa-code stat-icon"></i>
+              <span class="stat-number" data-target="15">0</span>
+              <span class="stat-label">Skills</span>
+            </div>
+            <div class="stat-card glass">
+              <i class="fa-solid fa-briefcase stat-icon"></i>
+              <span class="stat-number" data-target="2">0</span>
+              <span class="stat-label">Experience</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Timeline -->
+        <div class="timeline reveal-up">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass">
+              <span class="timeline-date">2024 — Present</span>
+              <h3>AI Graduate & Aspiring Engineer</h3>
+              <p>Seeking opportunities to apply ML and data analysis skills in professional environments.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass">
+              <span class="timeline-date">2022 — 2024</span>
+              <h3>University AI Projects</h3>
+              <p>Built multiple AI systems including churn prediction, CNN classification, and RAG chatbots.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass">
+              <span class="timeline-date">2020 — 2024</span>
+              <h3>Bachelor's in Artificial Intelligence</h3>
+              <p>Faculty of AI, Machine Learning Department — Grade: Very Good.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EDUCATION ==================== -->
+    <section class="education section" id="education">
+      <div class="container">
+        <header class="section-header reveal-up">
+          <span class="section-tag">Education</span>
+          <h2 class="section-title">Academic Journey</h2>
+          <p class="section-subtitle">Building a strong foundation in Artificial Intelligence.</p>
+        </header>
+
+        <div class="edu-timeline">
+          <article class="edu-card glass reveal-up">
+            <div class="edu-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div class="edu-body">
+              <span class="edu-years">2020 — 2024</span>
+              <h3>Bachelor's Degree</h3>
+              <p class="edu-uni">Faculty of Artificial Intelligence</p>
+              <p class="edu-dept">Machine Learning Department</p>
+              <ul class="edu-achievements">
+                <li><i class="fa-solid fa-star"></i> Grade: Very Good</li>
+                <li><i class="fa-solid fa-flask"></i> Multiple AI research projects</li>
+                <li><i class="fa-solid fa-trophy"></i> Practical ML & Data Analysis experience</li>
+                <li><i class="fa-brands fa-python"></i> Advanced Python development</li>
+              </ul>
+            </div>
+            <div class="edu-badge">Graduated</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS ==================== -->
+    <section class="skills section" id="skills">
+      <div class="container">
+        <header class="section-header reveal-up">
+          <span class="section-tag">Skills</span>
+          <h2 class="section-title">Technical Expertise</h2>
+          <p class="section-subtitle">Tools and technologies I work with daily.</p>
+        </header>
+
+        <div class="skills-wrapper">
+          <!-- Programming -->
+          <div class="skill-category reveal-up">
+            <h3 class="skill-cat-title"><i class="fa-solid fa-laptop-code"></i> Programming</h3>
+            <div class="skill-list">
+              <div class="skill-item" data-progress="92"><span class="skill-name"><i class="fa-brands fa-python"></i> Python</span><div class="skill-bar"><div class="skill-fill"></div></div><span class="skill-pct">92%</span></div>
+              <div class="skill-item" data-progress="70"><span class="skill-name"><i class="fa-solid fa-code"></i> C++</span><div class="skill-bar"><div class="skill-fill"></div></div><span class="skill-pct">70%</span></div>
+              <div class="skill-item" data-progress="75"><span class="skill-name"><i class="fa-brands fa-java"></i> Java</span><div class="skill-bar"><div class="skill-fill"></div></div><span class="skill-pct">75%</span></div>
+              <div class="skill-item" data-progress="80"><span class="skill-name"><i class="fa-brands fa-js"></i> JavaScript</span><div class="skill-bar"><div class="skill-fill"></div></div><span class="skill-pct">80%</span></div>
+              <div class="skill-item" data-progress="88"><span class="skill-name"><i class="fa-brands fa-html5"></i> HTML</span><div class="skill-bar"><div class="skill-fill"></div></div><span class="skill-pct">88%</span></div>
+              <div class="skill-item" data-progress="85"><span class="skill-name"><i class="fa-brands fa-css3-alt"></i> CSS</span><div class="skill-bar"><div class="skill-fill"></div></div><span class="skill-pct">85%</span></div>
+            </div>
+          </div>
+
+          <!-- Machine Learning -->
+          <div class="skill-category reveal-up">
+            <h3 class="skill-cat-title"><i class="fa-solid fa-brain"></i> Machine Learning</h3>
+            <div class="skill-list">
+              <div class="skill-item" data-progress="90"><span class="skill-name"><i class="fa-solid fa-robot"></i> Deep Learning</span><div class="skill-bar"><div class="skill-fill"></div></div><span class="skill-pct">90%</span></div>
+              <div class="skill-item" data-progress="85"><span class="skill-name"><i class="fa-solid fa-eye"></i> Computer Vision</span><div class="skill-bar"><div class="skill-fill"></div></div><span class="skill-pct">85%</span></div>
+              <div class="skill-item" data-progress="88"><span class="skill-name"><i class="fa-solid fa-chart-pie"></i> Data Analysis</span><div class="skill-bar"><div class="skill-fill"></div></div><span class="skill-pct">88%</span></div>
+              <div class="skill-item" data-progress="82"><span class="skill-name"><i class="fa-solid fa-database"></i> SQL</span><div class="skill-bar"><div class="skill-fill"></div></div><span class="skill-pct">82%</span></div>
+              <div class="skill-item" data-progress="80"><span class="skill-name"><i class="fa-brands fa-git-alt"></i> Git</span><div class="skill-bar"><div class="skill-fill"></div></div><span class="skill-pct">80%</span></div>
+              <div class="skill-item" data-progress="78"><span class="skill-name"><i class="fa-brands fa-github"></i> GitHub</span><div class="skill-bar"><div class="skill-fill"></div></div><span class="skill-pct">78%</span></div>
+            </div>
+          </div>
+
+          <!-- Soft Skills -->
+          <div class="skill-category reveal-up">
+            <h3 class="skill-cat-title"><i class="fa-solid fa-users"></i> Soft Skills</h3>
+            <div class="soft-skills-grid">
+              <div class="soft-skill-card glass"><i class="fa-solid fa-lightbulb"></i><span>Problem Solving</span></div>
+              <div class="soft-skill-card glass"><i class="fa-solid fa-comments"></i><span>Communication</span></div>
+              <div class="soft-skill-card glass"><i class="fa-solid fa-people-group"></i><span>Teamwork</span></div>
+              <div class="soft-skill-card glass"><i class="fa-solid fa-clock"></i><span>Time Management</span></div>
+              <div class="soft-skill-card glass"><i class="fa-solid fa-book-open"></i><span>Fast Learner</span></div>
+              <div class="soft-skill-card glass"><i class="fa-solid fa-magnifying-glass-chart"></i><span>Critical Thinking</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS ==================== -->
+    <section class="projects section" id="projects">
+      <div class="container">
+        <header class="section-header reveal-up">
+          <span class="section-tag">Portfolio</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-subtitle">A selection of my best AI and data work.</p>
+        </header>
+
+        <div class="projects-grid">
+          <!-- 1. Customer Churn Prediction -->
+          <article class="project-card glass reveal-up">
+            <div class="project-img">
+              <img src="image/Churn Analysis - Prediction.png" alt="Customer Churn Prediction">
+            </div>
+            <div class="project-body">
+              <h3>Customer Churn Prediction</h3>
+              <p>ML model to predict customer churn and help businesses improve retention strategies.</p>
+              <div class="project-tech"><span>Python</span><span>Scikit-learn</span><span>Pandas</span></div>
+              <div class="project-links">
+                <a href="#" class="btn btn-sm btn-outline ripple"><i class="fa-brands fa-github"></i> GitHub</a>
+                <a href="#" class="btn btn-sm btn-primary ripple"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. Heart Disease Prediction -->
+          <article class="project-card glass reveal-up">
+            <div class="project-img">
+              <img src="image/Heart Disease Prediction.jfif" alt="Heart Disease Prediction">
+            </div>
+            <div class="project-body">
+              <h3>Heart Disease Prediction</h3>
+              <p>Healthcare ML system predicting heart disease risk from patient health metrics.</p>
+              <div class="project-tech"><span>Python</span><span>ML</span><span>Healthcare</span></div>
+              <div class="project-links">
+                <a href="#" class="btn btn-sm btn-outline ripple"><i class="fa-brands fa-github"></i> GitHub</a>
+                <a href="#" class="btn btn-sm btn-primary ripple"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Image Classification using CNN -->
+          <article class="project-card glass reveal-up">
+            <div class="project-img">
+              <img src="image/Image Classification using CNN.png" alt="Image Classification using CNN">
+            </div>
+            <div class="project-body">
+              <h3>Image Classification using CNN</h3>
+              <p>Deep learning CNN model for accurate multi-class image classification.</p>
+              <div class="project-tech"><span>TensorFlow</span><span>CNN</span><span>Python</span></div>
+              <div class="project-links">
+                <a href="#" class="btn btn-sm btn-outline ripple"><i class="fa-brands fa-github"></i> GitHub</a>
+                <a href="#" class="btn btn-sm btn-primary ripple"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Object Detection System -->
+          <article class="project-card glass reveal-up">
+            <div class="project-img">
+              <img src="image/Object Detection System.jfif" alt="Object Detection System">
+            </div>
+            <div class="project-body">
+              <h3>Object Detection System</h3>
+              <p>Real-time object detection powered by computer vision and deep learning.</p>
+              <div class="project-tech"><span>OpenCV</span><span>YOLO</span><span>Python</span></div>
+              <div class="project-links">
+                <a href="#" class="btn btn-sm btn-outline ripple"><i class="fa-brands fa-github"></i> GitHub</a>
+                <a href="#" class="btn btn-sm btn-primary ripple"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. Sales Data Dashboard -->
+          <article class="project-card glass reveal-up">
+            <div class="project-img">
+              <img src="image/Sales Data Dashboard.png" alt="Sales Data Dashboard">
+            </div>
+            <div class="project-body">
+              <h3>Sales Data Dashboard</h3>
+              <p>Interactive dashboard visualizing sales trends and business KPIs.</p>
+              <div class="project-tech"><span>Python</span><span>Plotly</span><span>SQL</span></div>
+              <div class="project-links">
+                <a href="#" class="btn btn-sm btn-outline ripple"><i class="fa-brands fa-github"></i> GitHub</a>
+                <a href="#" class="btn btn-sm btn-primary ripple"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. Chatbot using RAG -->
+          <article class="project-card glass reveal-up">
+            <div class="project-img">
+              <img src="image/Chatbot using RAG.jfif" alt="Chatbot using RAG">
+            </div>
+            <div class="project-body">
+              <h3>Chatbot using RAG</h3>
+              <p>Intelligent chatbot with Retrieval-Augmented Generation for context-aware answers.</p>
+              <div class="project-tech"><span>LLM</span><span>RAG</span><span>Python</span></div>
+              <div class="project-links">
+                <a href="#" class="btn btn-sm btn-outline ripple"><i class="fa-brands fa-github"></i> GitHub</a>
+                <a href="#" class="btn btn-sm btn-primary ripple"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TESTIMONIALS ==================== -->
+    <section class="testimonials section" id="testimonials">
+      <div class="container">
+        <header class="section-header reveal-up">
+          <span class="section-tag">Testimonials</span>
+          <h2 class="section-title">What Clients Say</h2>
+          <p class="section-subtitle">Trusted by professionals who value quality work.</p>
+        </header>
+
+        <div class="testimonial-slider reveal-up">
+          <div class="slider-track" id="slider-track">
+            <div class="testimonial-slide glass">
+              <div class="testimonial-avatar"><i class="fa-solid fa-user"></i></div>
+              <div class="testimonial-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              <p class="testimonial-text">"Outstanding work. Abdelrahman delivered a professional AI solution and exceeded all expectations."</p>
+              <h4 class="testimonial-name">Ahmed Hassan</h4>
+              <span class="testimonial-role">Project Manager</span>
+            </div>
+            <div class="testimonial-slide glass">
+              <div class="testimonial-avatar"><i class="fa-solid fa-user"></i></div>
+              <div class="testimonial-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              <p class="testimonial-text">"Very skilled in Data Analysis. Highly recommended with excellent communication throughout the project."</p>
+              <h4 class="testimonial-name">Sara Mohamed</h4>
+              <span class="testimonial-role">Data Scientist</span>
+            </div>
+            <div class="testimonial-slide glass">
+              <div class="testimonial-avatar"><i class="fa-solid fa-user"></i></div>
+              <div class="testimonial-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              <p class="testimonial-text">"Excellent Machine Learning knowledge. Fast delivery and clean, production-ready implementation."</p>
+              <h4 class="testimonial-name">Omar Ali</h4>
+              <span class="testimonial-role">Tech Lead</span>
+            </div>
+          </div>
+          <div class="slider-controls">
+            <button class="slider-btn" id="slider-prev" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+            <div class="slider-dots" id="slider-dots"></div>
+            <button class="slider-btn" id="slider-next" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SERVICES ==================== -->
+    <section class="services section" id="services">
+      <div class="container">
+        <header class="section-header reveal-up">
+          <span class="section-tag">Services</span>
+          <h2 class="section-title">What I Offer</h2>
+          <p class="section-subtitle">Professional services tailored to your needs.</p>
+        </header>
+
+        <div class="services-grid">
+          <div class="service-card glass reveal-up">
+            <div class="service-icon"><i class="fa-solid fa-microchip"></i></div>
+            <h3>AI Solutions</h3>
+            <p>End-to-end artificial intelligence solutions designed to automate and optimize your business processes.</p>
+          </div>
+          <div class="service-card glass reveal-up">
+            <div class="service-icon"><i class="fa-solid fa-brain"></i></div>
+            <h3>Machine Learning</h3>
+            <p>Custom ML models built, trained, and deployed to solve your most complex predictive challenges.</p>
+          </div>
+          <div class="service-card glass reveal-up">
+            <div class="service-icon"><i class="fa-solid fa-chart-line"></i></div>
+            <h3>Data Analysis</h3>
+            <p>Deep data exploration, statistical analysis, and actionable insights from your raw datasets.</p>
+          </div>
+          <div class="service-card glass reveal-up">
+            <div class="service-icon"><i class="fa-brands fa-python"></i></div>
+            <h3>Python Development</h3>
+            <p>Robust Python applications, scripts, and automation tools built with clean, maintainable code.</p>
+          </div>
+          <div class="service-card glass reveal-up">
+            <div class="service-icon"><i class="fa-solid fa-globe"></i></div>
+            <h3>Web Development</h3>
+            <p>Modern, responsive websites and web applications with elegant UI and seamless user experience.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT ==================== -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <header class="section-header reveal-up">
+          <span class="section-tag">Contact</span>
+          <h2 class="section-title">Get In Touch</h2>
+          <p class="section-subtitle">Let's collaborate on your next big idea.</p>
+        </header>
+
+        <div class="contact-grid">
+          <form class="contact-form glass reveal-left" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your Name" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="your@email.com" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Project Inquiry" required>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg ripple">
+              <i class="fa-solid fa-paper-plane"></i> Send Message
+            </button>
+            <p class="form-status" id="form-status" role="status"></p>
+          </form>
+
+          <div class="contact-info reveal-right">
+            <div class="info-card glass">
+              <i class="fa-solid fa-envelope"></i>
+              <div>
+                <h4>Email</h4>
+                <a href="mailto:abdelrahman194283@gmail.com">abdelrahman194283@gmail.com</a>
+              </div>
+            </div>
+            <div class="info-card glass">
+              <i class="fa-solid fa-phone"></i>
+              <div>
+                <h4>Phone</h4>
+                <a href="tel:01069722921">01069722921</a>
+              </div>
+            </div>
+            <div class="info-card glass">
+              <i class="fa-solid fa-location-dot"></i>
+              <div>
+                <h4>Location</h4>
+                <p>Egypt</p>
+              </div>
+            </div>
+            <div class="info-social">
+              <a href="https://www.linkedin.com/in/abdelrahman-tawfik159753?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a href="https://wa.me/201069722921" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+            <div class="map-placeholder glass">
+              <i class="fa-solid fa-map-location-dot"></i>
+              <span>Google Map Placeholder</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="nav-logo">
+          <span class="logo-mark">AM</span>
+          <span class="logo-text">Abdelrahman</span>
+        </a>
+        <p>AI Engineer & Data Analyst crafting intelligent solutions for the future.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-social">
+        <h4>Follow Me</h4>
+        <div class="footer-social-icons">
+          <a href="https://www.linkedin.com/in/abdelrahman-tawfik159753?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://github.com"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="GitHub">
+        <i class="fa-brands fa-github"></i>
+          <a href="https://www.facebook.com/share/18VnoVzicm/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="mailto:abdelrahman194283@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <p>&copy; 2026 Abdelrahman Mohamed. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Back To Top -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
