@@ -10,10 +10,10 @@
      Constants & State
      ========================================================== */
   const TITLES = [
-    'AI Student',
-    'Machine Learning Enthusiast',
+    'Artificial Intelligence Engineer',
+    'Specialized in Machine Learning',
     'Data Analyst',
-    'Future AI Engineer',
+    'Predictive Modeling',
   ];
 
   const THEME_KEY = 'portfolio-theme';
